@@ -1,0 +1,15 @@
+Language: Cpp
+BasedOnStyle: LLVM # Options: Google, Chromium, Mozilla, WebKit, Microsoft
+
+# Force clang-format to use the latest language standard
+Standard: Latest 
+
+# Common modern C++ adjustments
+IndentWidth: 4
+TabWidth: 4
+UseTab: Never
+ColumnLimit: 100
+
+# Keeps modern features like 'if consteval' or short lambdas readable
+AllowShortBlocksOnASingleLine: Empty
+AllowShortFunctionsOnASingleLine: Inline
